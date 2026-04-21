@@ -1,16 +1,33 @@
-# React + Vite
+# ⚙️ AI-Powered Settings Engine
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)](https://reactrouter.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-Currently, two official plugins are available:
+**AI-Powered Settings Engine** is a sophisticated dashboard architecture designed for high-scale e-commerce or SaaS platforms. It features a deeply nested routing system and a persistent AI Assistant that simplifies complex navigation through natural language processing.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🧩 Modular Architecture
+The project is built with high reusability in mind. Using custom components like `PageWrapper` and `SettingRow`, the entire interface maintains a consistent, premium feel while keeping the codebase DRY (Don't Repeat Yourself).
 
-## Expanding the ESLint configuration
+### 🛣️ Advanced Nested Routing
+Managed via `react-router-dom`, the application handles over **30+ unique routes** across multiple categories including:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🤖 Intelligent Navigation Assistant
+Integrated with a custom **Intent Engine**, the persistent `Chatbot` component allows users to jump directly to any setting. 
+> *Example:* Typing "I want to change my password" instantly triggers a route transition to `/settings/account/password`.
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Frontend Framework** | React.js (Functional Components & Hooks) |
+| **Routing** | React Router v6 |
+| **Styling** | Tailwind CSS (Utility-first approach) |
+| **Navigation Logic** | Custom Client-Side Intent Mapping |
+| **Icons & UI** | Lucide React / Custom UI Components |
